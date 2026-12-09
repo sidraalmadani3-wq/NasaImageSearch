@@ -1,0 +1,35 @@
+
+<resources>
+    <string name="app_name">NASA Image Search</string>
+    <string name="search">Search NASA</string>
+    <string name="saved">Saved Images</string>
+    <string name="settings">Settings</string>
+    <string name="help">Help</string>
+    <string name="choose_date">Choose date</string>
+    <string name="search_date">Search date</string>
+    <string name="save_image">Save image</string>
+    <string name="open_hd">Open HD image</string>
+    <string name="note_hint">Add a note (optional)</string>
+    <string name="loading">Loading...</string>
+    <string name="no_image">Choose a date and search for an image.</string>
+    <string name="delete">Delete selected</string>
+    <string name="language">Language</string>
+    <string name="english">English</string>
+    <string name="french">French (Canada)</string>
+    <string name="save_settings">Save settings</string>
+    <string name="settings_saved">Settings saved</string>
+    <string name="saved_success">Image saved</string>
+    <string name="nothing_selected">Select an image first</string>
+    <string name="deleted">Image deleted</string>
+    <string name="no_saved">No saved images yet</string>
+    <string name="date_label">Date:</string>
+    <string name="title_label">Title:</string>
+    <string name="note_label">Note:</string>
+    <string name="details">Image Details</string>
+    <string name="main_title">NASA Image of the Day</string>
+    <string name="help_text">Choose a date, then press Search NASA. When the image loads, you can save it. Open Saved Images to view or delete saved images. Use Settings to select the app language.</string>
+    <string name="error_api">Could not load the NASA image. Check your internet connection or API key.</string>
+    <string name="error_save">Could not save this image.</string>
+    <string name="navigation_drawer_open">Open navigation menu</string>
+    <string name="navigation_drawer_close">Close navigation menu</string>
+</resources>

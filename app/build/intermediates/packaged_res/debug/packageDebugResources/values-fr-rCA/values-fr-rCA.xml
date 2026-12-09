@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Recherche d’images NASA</string>
+    <string name="choose_date">Choisir une date</string>
+    <string name="date_label">Date :</string>
+    <string name="delete">Supprimer la sélection</string>
+    <string name="deleted">Image supprimée</string>
+    <string name="details">Détails de l’image</string>
+    <string name="english">Anglais</string>
+    <string name="error_api">Impossible de charger l’image NASA. Vérifiez votre connexion Internet ou votre clé API.</string>
+    <string name="error_save">Impossible d’enregistrer cette image.</string>
+    <string name="french">Français (Canada)</string>
+    <string name="help">Aide</string>
+    <string name="help_text">Choisissez une date, puis appuyez sur Rechercher sur NASA. Lorsque l’image est chargée, vous pouvez l’enregistrer. Ouvrez Images enregistrées pour consulter ou supprimer des images. Utilisez Paramètres pour choisir la langue.</string>
+    <string name="language">Langue</string>
+    <string name="loading">Chargement...</string>
+    <string name="main_title">Image NASA du jour</string>
+    <string name="navigation_drawer_close">Fermer le menu de navigation</string>
+    <string name="navigation_drawer_open">Ouvrir le menu de navigation</string>
+    <string name="no_image">Choisissez une date et recherchez une image.</string>
+    <string name="no_saved">Aucune image enregistrée</string>
+    <string name="note_hint">Ajouter une note (facultatif)</string>
+    <string name="note_label">Note :</string>
+    <string name="nothing_selected">Sélectionnez d’abord une image</string>
+    <string name="open_hd">Ouvrir l’image HD</string>
+    <string name="save_image">Enregistrer l’image</string>
+    <string name="save_settings">Enregistrer les paramètres</string>
+    <string name="saved">Images enregistrées</string>
+    <string name="saved_success">Image enregistrée</string>
+    <string name="search">Rechercher sur NASA</string>
+    <string name="search_date">Rechercher la date</string>
+    <string name="settings">Paramètres</string>
+    <string name="settings_saved">Paramètres enregistrés</string>
+    <string name="title_label">Titre :</string>
+</resources>

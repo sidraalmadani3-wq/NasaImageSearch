@@ -1,0 +1,10 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/settings" android:textSize="22sp" android:textStyle="bold" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/language" android:paddingTop="16dp" />
+    <RadioGroup android:id="@+id/language_group" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RadioButton android:id="@+id/english_radio" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/english" />
+        <RadioButton android:id="@+id/french_radio" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/french" />
+    </RadioGroup>
+    <Button android:id="@+id/save_settings_button" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/save_settings" />
+    <FrameLayout android:id="@+id/settings_fragment_container" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</LinearLayout>

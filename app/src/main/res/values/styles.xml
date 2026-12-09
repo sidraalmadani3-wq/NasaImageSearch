@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.NasaImageSearch" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#173B67</item>
+        <item name="colorPrimaryVariant">#102B4C</item>
+        <item name="colorSecondary">#E0A82E</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>

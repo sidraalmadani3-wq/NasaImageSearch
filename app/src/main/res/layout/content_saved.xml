@@ -1,0 +1,5 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/saved" android:textSize="22sp" android:textStyle="bold" android:paddingBottom="8dp" />
+    <ListView android:id="@+id/saved_list" android:layout_width="match_parent" android:layout_height="420dp" android:dividerHeight="1dp" />
+    <Button android:id="@+id/delete_button" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/delete" />
+</LinearLayout>

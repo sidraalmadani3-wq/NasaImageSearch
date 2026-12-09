@@ -1,0 +1,10 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <ImageView android:id="@+id/detail_image" android:layout_width="match_parent" android:layout_height="240dp" android:scaleType="centerCrop" android:contentDescription="Saved NASA image" />
+    <TextView android:id="@+id/detail_date" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="16sp" android:paddingTop="8dp" />
+    <TextView android:id="@+id/detail_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="20sp" android:textStyle="bold" android:paddingTop="8dp" />
+    <TextView android:id="@+id/detail_explanation" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="8dp" />
+    <TextView android:id="@+id/detail_note" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="8dp" />
+    <TextView android:id="@+id/detail_url" android:layout_width="match_parent" android:layout_height="wrap_content" android:autoLink="web" android:textColor="#1565C0" android:padding="8dp" />
+    <Button android:id="@+id/detail_open_button" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/open_hd" />
+    <FrameLayout android:id="@+id/fragment_container" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</LinearLayout>
